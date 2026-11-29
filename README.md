@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.nexusmods.com/profile/immortalsouul/mods"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-my%20mods-d98f40?style=for-the-badge&logo=nexusmods&logoColor=white"></a>
-  <img alt="Discord" src="https://img.shields.io/badge/Discord-immortal__souul-5865F2?style=for-the-badge&logo=discord&logoColor=white">
-  <img alt="Languages" src="https://img.shields.io/badge/EN%20·%20RU%20·%20PL-1b1f2a?style=for-the-badge">
+  <a href="https://www.nexusmods.com/profile/ImmortalSouull/mods"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-my%20mods-7a2420?style=for-the-badge&logo=nexusmods&logoColor=white"></a>
+  <img alt="Discord" src="https://img.shields.io/badge/Discord-immortal__souul-26262c?style=for-the-badge&logo=discord&logoColor=white">
+  <img alt="Languages" src="https://img.shields.io/badge/EN%20·%20RU%20·%20PL-26262c?style=for-the-badge">
 </p>
 
 I make mods that let you play single-player games **together with friends**, plus tools that make those
@@ -70,7 +70,7 @@ and unstuck.<br>
 
 ## Where to download
 
-My mods are published **only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/profile/immortalsouul/mods)**.
+My mods are published **only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/profile/ImmortalSouull/mods)**.
 Anything uploaded anywhere else is not from me and may be outdated or unsafe. Each mod's `LICENSE` says what is
 allowed; for anything else, ask me on Discord (**immortal_souul**).
 
