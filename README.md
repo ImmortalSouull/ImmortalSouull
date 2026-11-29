@@ -1,0 +1,77 @@
+<p align="center">
+  <img src="assets/banner.png" alt="ImmortalSouull — co-op & gameplay mods for PC games" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.nexusmods.com/profile/immortalsouul/mods"><img alt="Nexus Mods" src="https://img.shields.io/badge/Nexus%20Mods-my%20mods-d98f40?style=for-the-badge&logo=nexusmods&logoColor=white"></a>
+  <img alt="Discord" src="https://img.shields.io/badge/Discord-immortal__souul-5865F2?style=for-the-badge&logo=discord&logoColor=white">
+  <img alt="Languages" src="https://img.shields.io/badge/EN%20·%20RU%20·%20PL-1b1f2a?style=for-the-badge">
+</p>
+
+I make mods that let you play single-player games **together with friends**, plus tools that make those
+games nicer to play. Every mod is designed by me, built with the help of AI (Claude) and tested in the
+real game before it ships. Bug reports and ideas are always welcome — on Nexus or on Discord.
+
+## Mods
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/trepang2-coop"><img src="assets/card_t2.jpg" alt="Trepang2 Co-op"></a>
+<b>Trepang2 Co-op</b> — Horde and the whole story campaign together: checkpoints, cutscenes and missions follow
+the host, partners are fully animated. Join by IP or Steam invite.<br>
+<a href="https://github.com/ImmortalSouull/trepang2-coop/releases">Download</a> ·
+<a href="https://www.nexusmods.com/trepang2/mods/327">Nexus</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/zerosievert-coop"><img src="assets/card_zs.jpg" alt="ZERO Sievert Co-op"></a>
+<b>ZERO Sievert Co-op</b> — up to 8 players: shared raids by Steam or IP, one world, getting downed and
+reviving teammates, trading, extended difficulty settings.<br>
+<a href="https://github.com/ImmortalSouull/zerosievert-coop/releases">Download</a> ·
+<a href="https://www.nexusmods.com/zerosievert/mods/253">Nexus</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/DeadPixel"><img src="assets/card_dp.jpg" alt="DeadPixel"></a>
+<b>DeadPixel</b> — Minecraft inside Trepang2: bullet time slows Minecraft down, bullets chew through blocks,
+frags leave craters, zombies fight soldiers.<br>
+<a href="https://github.com/ImmortalSouull/DeadPixel/releases">Download</a> · Nexus page coming soon
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/BlockBreach"><img src="assets/card_bb.jpg" alt="BlockBreach"></a>
+<b>BlockBreach</b> — Minecraft inside Ready or Not: build cover mid-raid, set zombies on the suspects,
+breach a wall with TNT.<br>
+<a href="https://github.com/ImmortalSouull/BlockBreach/releases">Download</a> · Nexus page coming soon
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/green-hell-crafting-helper"><img src="assets/card_gh.jpg" alt="Green Hell Crafting Helper"></a>
+<b>Green Hell Crafting Helper</b> — an in-game recipe book: search any item, see what you can craft right
+now, fill the crafting table in one click, pin recipes to the screen.<br>
+<a href="https://github.com/ImmortalSouull/green-hell-crafting-helper/releases">Download</a> ·
+<a href="https://www.nexusmods.com/greenhell/mods/145">Nexus</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ImmortalSouull/rv-checkpoint-plus"><img src="assets/card_rv.jpg" alt="RV Checkpoint+"></a>
+<b>RV Checkpoint+</b> — save anywhere in RV There Yet?: quick save and load, a checkpoint menu, RV recovery
+and unstuck.<br>
+<a href="https://github.com/ImmortalSouull/rv-checkpoint-plus/releases">Download</a> ·
+<a href="https://www.nexusmods.com/rvthereyet/mods/79">Nexus</a>
+</td>
+</tr>
+</table>
+
+### In the works
+- **Kingdom Come: Co-Deliverance** — co-op for Kingdom Come: Deliverance II (beta soon)
+- **Red Dead Redemption 2 Co-op** — ride, hunt and fight together in Story Mode
+- Small standalone mods for Trepang2, built from player ideas
+
+## Where to download
+
+My mods are published **only here on GitHub and on [Nexus Mods](https://www.nexusmods.com/profile/immortalsouul/mods)**.
+Anything uploaded anywhere else is not from me and may be outdated or unsafe. Each mod's `LICENSE` says what is
+allowed; for anything else, ask me on Discord (**immortal_souul**).
+
+<sub>Unofficial fan mods, not affiliated with the developers or publishers of the games.</sub>
