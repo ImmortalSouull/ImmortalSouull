@@ -8,9 +8,11 @@
   <img alt="Languages" src="https://img.shields.io/badge/EN%20·%20RU%20·%20PL-26262c?style=for-the-badge">
 </p>
 
-I make mods that let you play single-player games **together with friends**, plus tools that make those
-games nicer to play. Every mod is designed by me, built with the help of AI (Claude) and tested in the
-real game before it ships. Bug reports and ideas are always welcome — on Nexus or on Discord.
+<p align="center"><i>Souls don't die — and neither should your playthroughs.</i></p>
+
+I make mods that turn single-player games into something you can share with friends, plus small tools that
+make those games nicer to play. Each one is designed by me, built with the help of AI (Claude) and tested in
+the real game before it ships. Bug reports and ideas are always welcome — on Nexus or on Discord.
 
 ## Mods
 
