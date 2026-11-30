@@ -38,13 +38,13 @@ reviving teammates, trading, extended difficulty settings.<br>
 <a href="https://github.com/ImmortalSouull/DeadPixel"><img src="assets/card_dp_dark.jpg" alt="DeadPixel"></a>
 <b>DeadPixel</b> — Minecraft inside Trepang2: bullet time slows Minecraft down, bullets chew through blocks,
 frags leave craters, zombies fight soldiers.<br>
-<a href="https://github.com/ImmortalSouull/DeadPixel/releases">Download</a> · Nexus page coming soon
+<a href="https://github.com/ImmortalSouull/DeadPixel/releases">Download</a> · <a href="https://www.nexusmods.com/trepang2/mods/358">Nexus</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/ImmortalSouull/BlockBreach"><img src="assets/card_bb_dark.jpg" alt="BlockBreach"></a>
 <b>BlockBreach</b> — Minecraft inside Ready or Not: build cover mid-raid, set zombies on the suspects,
 breach a wall with TNT.<br>
-<a href="https://github.com/ImmortalSouull/BlockBreach/releases">Download</a> · Nexus page coming soon
+<a href="https://github.com/ImmortalSouull/BlockBreach/releases">Download</a> · <a href="https://www.nexusmods.com/readyornot/mods/9486">Nexus</a>
 </td>
 </tr>
 <tr>
