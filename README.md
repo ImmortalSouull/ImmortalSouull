@@ -66,7 +66,8 @@ and unstuck.<br>
 </table>
 
 ### In the works
-- **Kingdom Come: Co-Deliverance** — co-op for Kingdom Come: Deliverance II (beta soon)
+- **Kingdom Come Co-Deliverance 2** — co-op for Kingdom Come: Deliverance II, up to 4 players (public beta: [GitHub](https://github.com/ImmortalSouull/kcd2-coop) · [Nexus](https://www.nexusmods.com/kingdomcomedeliverance2/mods/4073))
+- **Kingdom Come Co-Deliverance** — the same co-op for the first Kingdom Come: Deliverance
 - **Red Dead Redemption 2 Co-op** — ride, hunt and fight together in Story Mode
 - Small standalone mods for Trepang2, built from player ideas
 
