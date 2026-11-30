@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ImmortalSouull — co-op & gameplay mods for PC games" width="100%">
+  <img src="assets/banner_dark.png" alt="ImmortalSouull — co-op & gameplay mods for PC games" width="100%">
 </p>
 
 <p align="center">
@@ -19,14 +19,14 @@ the real game before it ships. Bug reports and ideas are always welcome — on N
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/trepang2-coop"><img src="assets/card_t2.jpg" alt="Trepang2 Co-op"></a>
+<a href="https://github.com/ImmortalSouull/trepang2-coop"><img src="assets/card_t2_dark.jpg" alt="Trepang2 Co-op"></a>
 <b>Trepang2 Co-op</b> — Horde and the whole story campaign together: checkpoints, cutscenes and missions follow
 the host, partners are fully animated. Join by IP or Steam invite.<br>
 <a href="https://github.com/ImmortalSouull/trepang2-coop/releases">Download</a> ·
 <a href="https://www.nexusmods.com/trepang2/mods/327">Nexus</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/zerosievert-coop"><img src="assets/card_zs.jpg" alt="ZERO Sievert Co-op"></a>
+<a href="https://github.com/ImmortalSouull/zerosievert-coop"><img src="assets/card_zs_dark.jpg" alt="ZERO Sievert Co-op"></a>
 <b>ZERO Sievert Co-op</b> — up to 8 players: shared raids by Steam or IP, one world, getting downed and
 reviving teammates, trading, extended difficulty settings.<br>
 <a href="https://github.com/ImmortalSouull/zerosievert-coop/releases">Download</a> ·
@@ -35,13 +35,13 @@ reviving teammates, trading, extended difficulty settings.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/DeadPixel"><img src="assets/card_dp.jpg" alt="DeadPixel"></a>
+<a href="https://github.com/ImmortalSouull/DeadPixel"><img src="assets/card_dp_dark.jpg" alt="DeadPixel"></a>
 <b>DeadPixel</b> — Minecraft inside Trepang2: bullet time slows Minecraft down, bullets chew through blocks,
 frags leave craters, zombies fight soldiers.<br>
 <a href="https://github.com/ImmortalSouull/DeadPixel/releases">Download</a> · Nexus page coming soon
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/BlockBreach"><img src="assets/card_bb.jpg" alt="BlockBreach"></a>
+<a href="https://github.com/ImmortalSouull/BlockBreach"><img src="assets/card_bb_dark.jpg" alt="BlockBreach"></a>
 <b>BlockBreach</b> — Minecraft inside Ready or Not: build cover mid-raid, set zombies on the suspects,
 breach a wall with TNT.<br>
 <a href="https://github.com/ImmortalSouull/BlockBreach/releases">Download</a> · Nexus page coming soon
@@ -49,14 +49,14 @@ breach a wall with TNT.<br>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/green-hell-crafting-helper"><img src="assets/card_gh.jpg" alt="Green Hell Crafting Helper"></a>
+<a href="https://github.com/ImmortalSouull/green-hell-crafting-helper"><img src="assets/card_gh_dark.jpg" alt="Green Hell Crafting Helper"></a>
 <b>Green Hell Crafting Helper</b> — an in-game recipe book: search any item, see what you can craft right
 now, fill the crafting table in one click, pin recipes to the screen.<br>
 <a href="https://github.com/ImmortalSouull/green-hell-crafting-helper/releases">Download</a> ·
 <a href="https://www.nexusmods.com/greenhell/mods/145">Nexus</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/ImmortalSouull/rv-checkpoint-plus"><img src="assets/card_rv.jpg" alt="RV Checkpoint+"></a>
+<a href="https://github.com/ImmortalSouull/rv-checkpoint-plus"><img src="assets/card_rv_dark.jpg" alt="RV Checkpoint+"></a>
 <b>RV Checkpoint+</b> — save anywhere in RV There Yet?: quick save and load, a checkpoint menu, RV recovery
 and unstuck.<br>
 <a href="https://github.com/ImmortalSouull/rv-checkpoint-plus/releases">Download</a> ·
