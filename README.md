@@ -70,6 +70,11 @@ and unstuck.<br>
 - **Kingdom Come Co-Deliverance** — the same co-op for the first Kingdom Come: Deliverance
 - **Red Dead Redemption 2 Co-op** — ride, hunt and fight together in Story Mode
 - Small standalone mods for Trepang2, built from player ideas
+- **H3MP2** — multiplayer for Hot Dogs, Horseshoes & Hand Grenades 2 (Venture on PC): see each other, shoot,
+  hand items over, a shared raid (test builds: [GitHub](https://github.com/ImmortalSouull/h3mp2/releases))
+- **Cursed for H3VR2** — any round, magazine and attachment fits anything, in the spirit of CursedDLLs
+  (1.0.0 out on [GitHub](https://github.com/ImmortalSouull/h3vr2-cursed/releases); the Nexus page goes live once
+  Nexus adds H3VR2), with more H3VR2 mods on the way
 
 ## Where to download
 
