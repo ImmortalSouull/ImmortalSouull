@@ -58,7 +58,7 @@ now, fill the crafting table in one click, pin recipes to the screen.<br>
 <td width="50%" valign="top">
 <a href="https://github.com/ImmortalSouull/rv-checkpoint-plus"><img src="assets/card_rv_dark.jpg" alt="RV Checkpoint+"></a>
 <b>RV Checkpoint+</b> — save anywhere in RV There Yet?: quick save and load, a checkpoint menu, RV recovery
-and unstuck.<br>
+and unstuck, up to 8 players.<br>
 <a href="https://github.com/ImmortalSouull/rv-checkpoint-plus/releases">Download</a> ·
 <a href="https://www.nexusmods.com/rvthereyet/mods/79">Nexus</a>
 </td>
