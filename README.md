@@ -14,6 +14,20 @@ I make mods that turn single-player games into something you can share with frie
 make those games nicer to play. Each one is designed by me, built with the help of AI (Claude) and tested in
 the real game before it ships. Bug reports and ideas are always welcome — on Nexus or on Discord.
 
+## Credits
+
+**ZERO Sievert 1.5 "Nuclear Winter"** (CABO Studio / Modern Wolf, 2026) — the game's official online co-op for up to
+4 players was built from four community co-op mods, and my [ZERO Sievert Co-op](https://github.com/ImmortalSouull/zerosievert-coop)
+is one of them. One of the developers noticed the mod and invited the modders to help. I'm credited as **Pavel Turchak**
+in the game's "Online Co-Op Support" credits and in the [1.5 announcement on Steam](https://store.steampowered.com/news/app/1782120).
+
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/credit_zs_ingame.png" alt="ZERO Sievert in-game credits: Online Co-Op Support"><br><sub>In-game credits</sub></td>
+<td width="50%" valign="top"><img src="assets/credit_zs_steam.png" alt="ZERO Sievert 1.5 Steam announcement thanking the co-op modders"><br><sub>Steam announcement</sub></td>
+</tr>
+</table>
+
 ## Mods
 
 <table>
